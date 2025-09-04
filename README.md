@@ -1,0 +1,1 @@
+This project uses a STM32 C031C6 microcontroller to command a multi-channel ADC based sensor to read temperature and relative humidity of a room. The data is simultaneously displayed on a SSD1306 OLED which uses I2C communication to talk to the microcontroller.
